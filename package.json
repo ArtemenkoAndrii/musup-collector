@@ -1,0 +1,28 @@
+{
+  "name": "musup-collector",
+  "version": "1.0.0",
+  "description": "WhatsApp collector using Baileys and GCP Pub/Sub",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "dev:local": "cross-env APP_ENV=local tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "start:vm": "cross-env APP_ENV=vm node dist/index.js"
+  },
+  "dependencies": {
+    "@google-cloud/pubsub": "^4.11.0",
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^6.7.18",
+    "dotenv": "^16.4.7",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/qrcode-terminal": "^0.12.2",
+    "cross-env": "^7.0.3",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

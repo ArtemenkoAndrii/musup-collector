@@ -1,0 +1,58 @@
+# Version control
+.git
+.gitignore
+
+# Dependencies (rebuilt inside the container)
+node_modules
+
+# Build output
+dist
+build
+*.tsbuildinfo
+
+# Runtime auth/session state
+auth
+
+# Environment files
+.env
+.env.*
+
+# GCP service account keys / secrets
+mas-home-*.json
+*.key
+*.pem
+*.p12
+secrets/
+
+# Docker artifacts
+*.tar
+*.tar.gz
+*.tgz
+Dockerfile
+.dockerignore
+
+# Logs
+logs
+*.log
+
+# Test / coverage
+coverage
+.nyc_output
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.vscode
+.idea
+*.iml
+
+# Temporary files
+tmp
+temp
+.cache
+
+# Documentation
+README.md
+LICENSE
